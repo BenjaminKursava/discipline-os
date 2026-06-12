@@ -1,0 +1,12 @@
+# Discipline OS — monorepo root
+.DS_Store
+*.log
+
+# Frontend and backend keep their own .gitignore files
+# (frontend/.gitignore, backend/.gitignore)
+
+# Local env / editor
+.idea
+.vscode/*
+!.vscode/extensions.json
+*.local
